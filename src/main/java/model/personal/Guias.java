@@ -5,7 +5,8 @@ import model.comun.Direccion;
 import model.comun.Rut;
 
 /**
- * Clase para los atributos de los guias turísticos que pertenecen a Llanquihue tour.
+ * Clase para los atributos de los guías turísticos que pertenecen a Llanquihue tour.
+ * Implementa contrato Registrable y Mostrable.
  */
 
 public class Guias extends Personal implements Registrable {

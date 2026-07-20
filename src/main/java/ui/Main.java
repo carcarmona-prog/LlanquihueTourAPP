@@ -22,6 +22,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * Clase principal donde creamos la logiica I/O del programa.
+ */
+
 public class Main {
 
     private static final Scanner sc = new Scanner(System.in);

@@ -3,7 +3,7 @@ package model.serviciosTours;
 import interfaces.Registrable;
 
 /**
- * Clase que contiene los atributos de servicio de las Excursion Personalised.
+ * Clase con atributos para Excursiones Personalizadas.
  * Extiende los atributos para las subclases e implementa interfaz Registrable y Mostrable.
  */
 

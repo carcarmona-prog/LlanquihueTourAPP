@@ -24,6 +24,25 @@ Sede: Duoc uc sede online
 
 7- Uso de Instanceof.
 
+Estructura del programa:
+
+📁ArchivosDeTexto         # Archivos de texto planos
+├──ClientesTxt
+         ├── datosClientes.txt
+├──ContratistasTxt
+         ├── Alojamientos.txt
+         ├── ColaboladoresExternos.txt
+         ├── Proveedores.txt
+├──PersonalTxt
+         ├──personal.txt
+         ├──Operadores.txt
+         ├─Guias.txt
+├──ServiciosTxt
+          ├──ExcursionesPersonalizadas.txt
+          ├──PaseosLacustres.txt
+          ├──RutasCulturales.txt
+          ├──ToursGastronomicos.txt
+
 📁 src/
 ├── ui/                      # Clase principal con el método main
 │   └── Main.java
@@ -79,10 +98,10 @@ Sede: Duoc uc sede online
 │       └── ToursGastronomicos.txt
 
 
-⚙️ Instrucciones para clonar y ejecutar el proyecto Clona el repositorio desde GitHub: git clone:  Abre el proyecto en IntelliJ IDEA.
+⚙️ Instrucciones para clonar y ejecutar el proyecto Clona el repositorio desde GitHub: git clone: https://github.com/carcarmona-prog/LlanquihueTourAPP.git Abre el proyecto en IntelliJ IDEA.
 
 Ejecuta el archivo Main.java desde el paquete ui.
 
 Sigue las instrucciones en consola o en la interfaz gráfica (si corresponde).
 
-Repositorio GitHub:  Fecha de entrega: 19/07/2026
+Repositorio GitHub: https://github.com/carcarmona-prog/LlanquihueTourAPP.git  Fecha de entrega: 19/07/2026

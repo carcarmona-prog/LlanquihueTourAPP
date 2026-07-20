@@ -2,6 +2,7 @@ package model.personal;
 
 /**
  * Clase para distribuir datos y atributos de los operadores locales.
+ * Implementa contrato Registrable y Mostrable.
  */
 
 import interfaces.Registrable;

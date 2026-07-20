@@ -23,6 +23,8 @@ import java.util.List;
 
 /**
  * Gestor encargado de la lógica de lectura y persistencia del programa.
+ * Metodos guardar y cargar para cada tipo de servicio o elemento.
+ * Lista dinámica Registrable con el fin de unificar la gestion del programa.
  */
 
 
@@ -120,7 +122,7 @@ public class GestorDatos {
     }
 
     // =========================================================
-    // Personal (clase base)
+    // Personal
     // =========================================================
 
     public void guardarPersonal(List<Personal> personas) {
@@ -252,7 +254,7 @@ public class GestorDatos {
     }
 
     // =========================================================
-    // ColaboradoresExternos (clase base, usada también directamente)
+    // ColaboradoresExternos
     // =========================================================
 
     public void guardarColaboradoresExternos(List<ColaboradoresExternos> colaboradores) {
@@ -415,8 +417,9 @@ public class GestorDatos {
         }
     }
 
-
-
+    // =========================================================
+    // Servicios turísticos
+    // =========================================================
 
 
 
@@ -530,10 +533,6 @@ public class GestorDatos {
         String limpio = texto == null ? "" : texto.trim().replace(".", "");
         return limpio.isEmpty() ? 0 : Integer.parseInt(limpio);
     }
-
-
-
-
 
     private void escribirLineas(String ruta, List<String> lineas) {
         try (BufferedWriter bw = new BufferedWriter(new FileWriter(ruta))) {

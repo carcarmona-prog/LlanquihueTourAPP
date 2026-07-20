@@ -2,6 +2,12 @@ package model.serviciosTours;
 
 import interfaces.Registrable;
 
+/**
+ * Clase que contiene los atributos de servicio de las Rutas Culturales.
+ * Extiende de ExcursionPersonalizada los atributos e implementa interfaz Registrable y Mostrable.
+ */
+
+
 public class PaseosLacustres extends ExcursionPersonalizada implements Registrable {
 
     private String tipoDeNavegacion;

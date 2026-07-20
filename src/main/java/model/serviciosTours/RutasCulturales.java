@@ -3,7 +3,7 @@ package model.serviciosTours;
 import interfaces.Registrable;
 
 /**
- * Clase que contiene los atributos de servicio de las Rutas Culturales.
+ * Clase que contiene los atributos de servicio de Rutas Culturales.
  * Extiende de ExcursionPersonalizada los atributos e implementa interfaz Registrable y Mostrable.
  */
 
