@@ -1,0 +1,6 @@
+Insumos Herrera;Ariana linares;22365478-9;Arii@hotmial.com;989585620;pasaje fresas;7854;Concepcion;Bio Bio
+Comercial Rivera;Tomás Aguilar;21478596-2;tomas.ag@gmail.com;912345987;pasaje olivos;9632;Talcahuano;Bio Bio
+Ferretería Los Andes;Marcela Fuentes;20369874-5;marce.f@gmail.com;987654210;calle laureles;7412;Chillán;Bio Bio
+Transportes Molina;Diego Castro;21987456-7;dcastro@yahoo.com;956789123;villa los álamos;3258;Los Ángeles;Bio Bio
+Panadería El Trigal;Fernanda Soto;22789654-3;fsoto@hotmail.com;934567892;pasaje amapolas;7854;San Rosendo;Bio Bio
+Agroinsumos del Sur;Ricardo Herrera;20965478-1;rherrera@gmail.com;945612379;calle magnolias;528;Cañete;Bio Bio

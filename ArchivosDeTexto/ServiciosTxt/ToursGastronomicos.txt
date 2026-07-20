@@ -1,0 +1,5 @@
+Ruta del vino;Degustación en viñedos locales;12;450.000;bus turístico
+Sabores del mar;Cata de mariscos y pescados;8;320.000;lancha
+Tour gourmet urbano;Recorrido por restaurantes de autor;7;600.000;minibús
+Cocina ancestral;Experiencia con comunidades originarias;6;380.000;jeep
+Dulces tradicionales;Visita a fábricas de confites;5;250.000;tren turístico

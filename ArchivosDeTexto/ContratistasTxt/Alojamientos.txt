@@ -1,0 +1,6 @@
+Hostal casita SPA;Daniel Perez;78256254-9;hostalCasita@gmail.com;979585704;las acacias;0254;Lota;Bio bio
+Hostal Sol y Mar;Andrea González;14523698-3;solymarhostal@gmail.com;987654321;avenida pacífico;112;Coronel;Bio Bio
+Cabañas El Bosque;Felipe Rojas;19874562-7;bosquecabanas@gmail.com;912345678;camino verde;87;Pucón;Araucanía
+Hotel Andes View;Carolina Muñoz;17654321-5;andesviewhotel@gmail.com;956789012;avenida cordillera;450;San Pedro de la Paz;Bio Bio
+Residencial Los Lagos;Martín Herrera;20987654-9;loslagosresidencial@gmail.com;934567890;pasaje lago azul;33;Puerto Varas;Los Lagos
+Hostal Bella Vista;Sofía Ramírez;18765432-4;bellavistahostal@gmail.com;945678901;calle mirador;215;Valdivia;Los Ríos

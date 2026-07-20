@@ -1,0 +1,6 @@
+Carlos Carmona;27;28012032-2;pasaje 2;2082;ñuñoa;Metropolitana;carlos@gmail.com;979535308;#0003
+María López;34;17894567-5;avenida central 45;302;La Florida;Metropolitana;maria.lopez@gmail.com;987654321;#0004#
+José Ramírez;22;20987654-9;calle norte 12;105;Providencia;Metropolitana;jose.ramirez@hotmail.com;912345678;#0005#
+Ana Torres;29;16543278-1;pasaje sur 8;501;Puente Alto;Metropolitana;ana.torres@yahoo.com;956789012;#0006#
+Luis Fernández;41;19876543-7;avenida del parque 120;702;Ñuñoa;Metropolitana;luis.fernandez@outlook.com;934567890;#0007#
+Claudia Pérez;26;18765432-4;calle oriente 33;210;Santiago Centro;Metropolitana;claudia.perez@gmail.com;945678901;#0008#

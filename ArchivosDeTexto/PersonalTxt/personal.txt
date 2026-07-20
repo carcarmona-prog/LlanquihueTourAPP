@@ -1,0 +1,6 @@
+Rebeca Flores;24;21362547-k;pasaje azul;306;Negrete;bio bio;rebe@gmial.com;989565402
+Matías Contreras;31;19874562-3;avenida los álamos;412;Lota;Bio Bio;matias.contreras@gmail.com;987654321
+Fernanda Silva;27;20987654-7;calle del sol;215;Coronel;Bio Bio;fernanda.silva@hotmail.com;912345678
+Jorge Herrera;35;17654321-9;pasaje verde;128;Curanilahue;Bio Bio;jorge.herrera@yahoo.com;956789012
+Camila Torres;29;16543278-5;avenida central;89;Los Ángeles;Bio Bio;camila.torres@outlook.com;934567890
+Sebastián Ramírez;40;18765432-1;calle norte;305;San Rosendo;Bio Bio;sebastian.ramirez@gmail.com;945678901

@@ -1,0 +1,6 @@
+Jose Melo;34;16125584-5;las casas;7858;Arauco;bio bio;js@gmail.com;989656525;Chofer Experto
+María Torres;28;17896532-2;San Miguel;4521;Concepción;bio bio;mtorres@gmail.com;912345678;Ingeniera Civil
+Luis Fernández;40;14589321-7;Providencia;9632;Temuco;araucanía;luisf@gmail.com;987654321;Profesor Matemáticas
+Carolina Soto;35;16325987-3;Ñuñoa;7854;Los Ángeles;bio bio;csoto@hotmail.com;956789123;Enfermera Jefe
+Pedro Ramírez;50;13254896-9;La Florida;3258;Valdivia;los rios;pramirez@yahoo.com;934567891;Administrador Público
+Ana González;31;18965321-4;Las Condes;7412;Chillán;ñuble;anagonzalez@gmail.com;945612378;Diseñadora Gráfica

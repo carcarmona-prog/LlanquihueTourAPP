@@ -1,0 +1,35 @@
+package model.serviciosTours;
+
+import interfaces.Registrable;
+
+public class PaseosLacustres extends ExcursionPersonalizada implements Registrable {
+
+    private String tipoDeNavegacion;
+
+    public PaseosLacustres(String tipoDeActividad, String nombre, int duracion, int precio, String tipoDeNavegacion) {
+        super(tipoDeActividad, nombre, duracion, precio);
+        this.tipoDeNavegacion = tipoDeNavegacion;
+    }
+
+    public String getTipoDeNavegacion() {
+        return tipoDeNavegacion;
+    }
+
+    public void setTipoDeNavegacion(String tipoDeNavegacion) {
+        this.tipoDeNavegacion = tipoDeNavegacion;
+    }
+    @Override
+    public void registrar() {
+        System.out.println("Registrando -> paseo de lacustres");
+    }
+
+    @Override
+    public String mostrarDatos() {
+        return "Paseo de lacustres -> Nombre del paseo: " + nombre + ", Duración: " + duracion + ", Precio: " + precio + ", Tipo de navegación: " + tipoDeNavegacion;
+    }
+
+    @Override
+    public  String toString(){
+        return mostrarDatos();
+    }
+}
