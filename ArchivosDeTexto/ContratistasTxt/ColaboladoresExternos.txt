@@ -1,4 +1,4 @@
-Botes chile SPA;Miguel Ramirez;28254256-3;miguelon@gmail.com;979525420;las rosas;7894;Antuco;Bio Bio
+nombreEmpresa;representante;Rut;email;telefono;Direccion
 Transporte Andes Ltda;Patricia López;19874563-2;patylopez@gmail.com;912345678;Los Pinos;4521;Laja;Bio Bio
 Servicios Marítimos SPA;Juan Herrera;21547896-7;jherrera@hotmail.com;987654321;Las Hortensias;9632;Coronel;Bio Bio
 AgroChile Ltda;Carolina Díaz;20458796-5;cdiaz@yahoo.com;956789123;El Bosque;7854;Mulchén;Bio Bio

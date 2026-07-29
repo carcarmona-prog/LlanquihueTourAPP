@@ -29,7 +29,13 @@ public class OperadorLocal extends Personal implements Registrable {
 
     @Override
     public String mostrarDatos() {
-        return "Operador Local -> Nombre: " + nombre + ", Edad: " + edad + ", RUT: " + rut + ", Dirección: " + direccion + ", Email: " + email + ", Teléfono: " + telefono + ", Especialidad: " + especialidad;
+        return "Operador Local -> Nombre: " + nombre + "\n"
+                + "Edad: " + edad + "\n"
+                + "RUT: " + rut + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Especialidad: " + especialidad;
     }
 
     @Override

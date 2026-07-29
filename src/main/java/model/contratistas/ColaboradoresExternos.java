@@ -85,7 +85,12 @@ public class ColaboradoresExternos implements Registrable {
 
     @Override
     public String mostrarDatos() {
-        return "Nombre de la empresa: " + nombreEmpresa + ", Representante: " + representante + ", RUT: " + rut + ", Email:  " + email + ", Teléfono: " + telefono + ", Dirección: " + direccion;
+        return "Nombre de la empresa: " + nombreEmpresa + "\n"
+                + "Representante: " + representante + "\n"
+                + "RUT: " + rut + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Dirección: " + direccion;
     }
     @Override
     public String toString() {

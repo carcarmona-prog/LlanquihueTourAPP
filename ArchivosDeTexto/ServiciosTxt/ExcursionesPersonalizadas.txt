@@ -1,6 +1,7 @@
-Paseo especial;Viaje por el bosque secreto;4;200.000
-Excursión mágica;Recorrido por cascadas ocultas;6;150.000
-Aventura nocturna;Observación de estrellas en la cordillera;12;300.000
-Tour cultural;Visita a pueblos originarios;8;220.000
-Ruta gastronómica;Degustación de sabores locales;15;500.000
-Paseo lacustre;Navegación por lago encantado;10;280.000
+tipoDeActividad;nombre;duración;precio
+Paseo especial;Viaje por el bosque secreto;4;200000
+Excursión mágica;Recorrido por cascadas ocultas;6;150000
+Aventura nocturna;Observación de estrellas en la cordillera;12;300000
+Tour cultural;Visita a pueblos originarios;8;220000
+Ruta gastronómica;Degustación de sabores locales;15;500000
+Paseo lacustre;Navegación por lago encantado;10;280000

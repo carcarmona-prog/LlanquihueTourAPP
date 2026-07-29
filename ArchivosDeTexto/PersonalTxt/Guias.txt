@@ -1,6 +1,8 @@
-Robert Sala;29;22548789-4;las Aguitas;789;Cabrero:bio bio;robe@gmail.com;979696985;ingles - frances
+nombre;edad;rut;direccion;email;telefono;idiomas
 Claudia Pérez;33;20458796-1;Villa Alegre;654;Yumbel;bio bio;claudia.p@gmail.com;912345987;español - portugues
 Felipe Rojas;27;19874563-7;Los Boldos;852;Laja;bio bio;frojas@hotmail.com;987654210;poliglota
 Andrea Muñoz;41;21547896-3;Santa Rosa;963;Coronel;bio bio;andream@gmail.com;934567892;Japones - chino
 Jorge Castillo;36;22369874-5;El Sauce;741;Mulchén;bio bio;jcastillo@yahoo.com;945612379;Arabe - turko
 Sofía Herrera;30;20987456-2;Los Aromos;528;Nacimiento;bio bio;sofia.h@gmail.com;956789124; Inglés - Alemán
+Lisandro martinez;27;25478958-8;pasaje 2;2345;pac;santiago;licha@gmail.com;989785421;inglés y frances
+jose;45;12365478-9;xx;87;san;san;msms@gmail.com;989547854;inglés

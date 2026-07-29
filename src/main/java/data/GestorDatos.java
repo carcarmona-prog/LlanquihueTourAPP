@@ -34,11 +34,11 @@ public class GestorDatos {
 
     private static final String RUTA_DATOS_CLIENTES = "ArchivosDeTexto/ClientesTxt/datosClientes.txt";
     private static final String RUTA_ALOJAMIENTOS = "ArchivosDeTexto/ContratistasTxt/Alojamientos.txt";
-    private static final String RUTA_COLABOLADORES_EXTERNOS = "ArchivosDeTexto/ContratistasTxt/ColaboladoresExternos.txt";
+    private static final String RUTA_COLABORADORES_EXTERNOS = "ArchivosDeTexto/ContratistasTxt/ColaboladoresExternos.txt";
     private static final String RUTA_PROVEEDORES = "ArchivosDeTexto/ContratistasTxt/Proveedores.txt";
     private static final String RUTA_GUIAS = "ArchivosDeTexto/PersonalTxt/Guias.txt";
     private static final String RUTA_OPERADORES = "ArchivosDeTexto/PersonalTxt/Operadores.txt";
-    private static final String RUTA_PERSONAL = "ArchivosDeTexto/PersonalTxt/personal.txt";
+    private static final String RUTA_PERSONAL = "ArchivosDeTexto/PersonalTxt/Personal.txt";
     private static final String RUTA_EXCURSION_PERSONALIZADAS = "ArchivosDeTexto/ServiciosTxt/ExcursionesPersonalizadas.txt";
     private static final String RUTA_PASEOS_LACUSTRES = "ArchivosDeTexto/ServiciosTxt/PaseosLacustres.txt";
     private static final String RUTA_RUTAS_CULTURALES = "ArchivosDeTexto/ServiciosTxt/RutasCulturales.txt";
@@ -49,9 +49,9 @@ public class GestorDatos {
     private static final String ENCABEZADO_PASEOS_LACUSTRES = "tipoDeActividad;nombre;duración;precio;tipo De Navegación";
     private static final String ENCABEZADO_RUTAS_CULTURALES = "tipoDeActividad;nombre;duración;precio;numeroDeParadas";
     private static final String ENCABEZADO_TOURS_GASTRONOMICOS = "tipoDeActividad;nombre;duración;precio;tipoDeTransporte";
-    private static final String ENCABEZADO_CLIENTES = "nombre;edad;rut;direccion;email;telefono;numero de cliente";
+    private static final String ENCABEZADO_CLIENTES = "nombre;edad;rut;dirección;email;teléfono;numero de cliente";
     private static final String ENCABEZADO_ALOJAMIENTOS = "nombre empresa;representante;rut;email;telefono;direccion;precio por noche";
-    private static final String ENCABEZADO_COLABOLADORES_EXTERNOS = "nombreEmpresa;representante;Rut;email;telefono;Direccion";
+    private static final String ENCABEZADO_COLABORADORES_EXTERNOS = "nombreEmpresa;representante;Rut;email;telefono;Direccion";
     private static final String ENCABEZADO_GUIAS = "nombre;edad;rut;direccion;email;telefono;idiomas";
     private static final String ENCABEZADO_PERSONAL = "nombre;edad;dirección;email;telefono";
     private static final String ENCABEZADO_OPERADORES = "nombre;edad;dirección;email;telefono;especialidad";
@@ -60,55 +60,28 @@ public class GestorDatos {
 
 
     public void guardarTodos(List<Registrable> gestorServicios) {
-     List<PaseosLacustres> paseosLacustres = new ArrayList<>();
-     List<Alojamientos> alojamientos = new ArrayList<>();
-     List<ColaboradoresExternos> colaboradoresExternos = new ArrayList<>();
-     List<Cliente> clientes = new ArrayList<>();
-     List<Proveedores> proveedores = new ArrayList<>();
-     List<Guias> guias = new ArrayList<>();
-     List<OperadorLocal>  operadores = new ArrayList<>();
-     List<Personal> personal = new ArrayList<>();
-     List<ExcursionPersonalizada> excursionPersonalizada = new ArrayList<>();
-     List<RutasCulturales> rutasCulturales = new ArrayList<>();
-     List<ToursGastronomicos>  toursGastronomicos = new ArrayList<>();
+        List<PaseosLacustres> paseosLacustres = new ArrayList<>();
+        List<RutasCulturales> rutasCulturales = new ArrayList<>();
+        List<ToursGastronomicos> toursGastronomicos = new ArrayList<>();
+        List<ExcursionPersonalizada> excursionPersonalizada = new ArrayList<>();
+        for (Registrable registrable : gestorServicios) {
+            // --- Servicios: subclases de ExcursionPersonalizada, SIEMPRE antes que la base ---
+            if (registrable instanceof PaseosLacustres p) {
+                paseosLacustres.add(p);
+            } else if (registrable instanceof RutasCulturales r) {
+                rutasCulturales.add(r);
+            } else if (registrable instanceof ToursGastronomicos t) {
+                toursGastronomicos.add(t);
+            } else if (registrable instanceof ExcursionPersonalizada e) {
+                excursionPersonalizada.add(e);
 
-     for (Registrable registrable : gestorServicios) {
-         if(registrable instanceof PaseosLacustres p){
-             paseosLacustres.add(p);
-         } else if (registrable instanceof Alojamientos a) {
-             alojamientos.add(a);
-         } else if (registrable instanceof  ColaboradoresExternos co) {
-             colaboradoresExternos.add(co);
-         } else if (registrable instanceof Cliente c) {
-             clientes.add(c);
-         } else if (registrable instanceof  Proveedores pr) {
-             proveedores.add(pr);
-         } else if (registrable instanceof Guias g) {
-             guias.add(g);
-         } else if (registrable instanceof  OperadorLocal o) {
-             operadores.add(o);
-         } else if (registrable instanceof Personal pe) {
-             personal.add(pe);
-         } else if (registrable instanceof  ExcursionPersonalizada e) {
-             excursionPersonalizada.add(e);
-         } else if (registrable instanceof RutasCulturales r) {
-             rutasCulturales.add(r);
-         } else if (registrable instanceof ToursGastronomicos t) {
-             toursGastronomicos.add(t);
-
-         }
+            }
      }
         guardarPaseosLacustres(paseosLacustres);
         guardarRutasCulturales(rutasCulturales);
         guardarToursGastronomicos(toursGastronomicos);
         guardarExcursionesPersonalizadas(excursionPersonalizada);
-        guardarClientes(clientes);
-        guardarAlojamientos(alojamientos);
-        guardarColaboradoresExternos(colaboradoresExternos);
-        guardarProveedores(proveedores);
-        guardarPersonal(personal);
-        guardarGuias(guias);
-        guardarOperadores(operadores);
+
 
     }
 
@@ -143,13 +116,16 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_PERSONAL);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 9) continue;
+            if (c.length < 9){
+                System.out.println("fila " + i + " de Personal.txt tienes menos datos ingresados de los esperados (" + c.length + " de 9), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[3], c[4], c[5], c[6]);
                 gestor.agregar(new Personal(c[0], parsearEntero(c[1]), rut, direccion, c[7], c[8]));
             } catch (RutInvalidoException e) {
-                System.out.println("Fila " + i + " de personal.txt con RUT inválido, se omite: " + e.getMessage());
+                System.out.println("Fila " + i + " de Personal.txt con RUT inválido, se omite: " + e.getMessage());
             }
         }
     }
@@ -176,7 +152,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_GUIAS);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 10) continue;
+            if (c.length < 10){
+                System.out.println("fila " + i + " de Guias.txt tienes menos datos ingresados de los esperados (" + c.length + " de 10), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[3], c[4], c[5], c[6]);
@@ -211,7 +190,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_OPERADORES);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 10) continue;
+            if (c.length < 10){
+                System.out.println("fila " + i + " de Operadores.txt tienes menos datos ingresados de los esperados (" + c.length + " de 10), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[3], c[4], c[5], c[6]);
@@ -259,7 +241,7 @@ public class GestorDatos {
 
     public void guardarColaboradoresExternos(List<ColaboradoresExternos> colaboradores) {
         List<String> lineas = new ArrayList<>();
-        lineas.add(ENCABEZADO_COLABOLADORES_EXTERNOS);
+        lineas.add(ENCABEZADO_COLABORADORES_EXTERNOS);
         for (ColaboradoresExternos c : colaboradores) {
             lineas.add(String.join(";",
                     c.getNombreEmpresa(), c.getRepresentante(), c.getRut().getNumero(),
@@ -268,14 +250,17 @@ public class GestorDatos {
                     c.getDireccion().getComuna(), c.getDireccion().getRegion()
             ));
         }
-        escribirLineas(RUTA_COLABOLADORES_EXTERNOS, lineas);
+        escribirLineas(RUTA_COLABORADORES_EXTERNOS, lineas);
     }
 
     public void cargarColaboradoresExternos(Gestor<Registrable> gestor) {
-        List<String> lineas = leerLineas(RUTA_COLABOLADORES_EXTERNOS);
+        List<String> lineas = leerLineas(RUTA_COLABORADORES_EXTERNOS);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 9) continue;
+            if (c.length < 9){
+                System.out.println("fila " + i + " de ColaboladoresExternos.txt tienes menos datos ingresados de los esperados (" + c.length + " de 9), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[5], c[6], c[7], c[8]);
@@ -310,7 +295,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_ALOJAMIENTOS);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 10) continue;
+            if (c.length < 10){
+                System.out.println("fila " + i + " de Alojamientos.txt tienes menos datos ingresados de los esperados (" + c.length + " de 10), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[5], c[6], c[7], c[8]);
@@ -344,7 +332,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_PROVEEDORES);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 10) continue;
+            if (c.length < 10){
+                System.out.println("fila " + i + " de Proveedores.txt tienes menos datos ingresados de los esperados (" + c.length + " de 10), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[5], c[6], c[7], c[8]);
@@ -406,7 +397,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_DATOS_CLIENTES);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 10) continue;
+            if (c.length < 10){
+                System.out.println("fila " + i + " de datosClientes.txt tienes menos datos ingresados de los esperados (" + c.length + " de 10), se omite.");
+            continue;
+        }
             try {
                 Rut rut = new Rut(c[2]);
                 Direccion direccion = new Direccion(c[3], c[4], c[5], c[6]);
@@ -441,7 +435,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_EXCURSION_PERSONALIZADAS);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 4) continue;
+            if (c.length < 4) {
+                System.out.println("fila " + i + " de ExcursionesPersonalizadas.txt tienes menos datos ingresados de los esperados (" + c.length + " de 4), se omite.");
+                continue;
+            }
             gestor.agregar(new ExcursionPersonalizada(
                     c[0], c[1], parsearEntero(c[2]), parsearEntero(c[3])
             ));
@@ -467,7 +464,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_PASEOS_LACUSTRES);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 5) continue;
+            if (c.length < 5){
+                System.out.println("fila " + i + " de PaseosLacustres.txt tienes menos datos ingresados de los esperados (" + c.length + " de 5), se omite.");
+            continue;
+        }
             gestor.agregar(new PaseosLacustres(
                     c[0], c[1], parsearEntero(c[2]), parsearEntero(c[3]), c[4]
             ));
@@ -493,7 +493,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_RUTAS_CULTURALES);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 5) continue;
+            if (c.length < 5){
+                System.out.println("fila " + i + " de RutasCulturales.txt tienes menos datos ingresados de los esperados (" + c.length + " de 5), se omite.");
+            continue;
+        }
             gestor.agregar(new RutasCulturales(
                     c[0], c[1], parsearEntero(c[2]), parsearEntero(c[3]), parsearEntero(c[4])
             ));
@@ -519,7 +522,10 @@ public class GestorDatos {
         List<String> lineas = leerLineas(RUTA_TOURS_GASTRONOMICOS);
         for (int i = 1; i < lineas.size(); i++) {
             String[] c = lineas.get(i).split(";");
-            if (c.length < 5) continue;
+            if (c.length < 5){
+                System.out.println("fila " + i + " de ToursGastronimicos.txt tienes menos datos ingresados de los esperados (" + c.length + " de 5), se omite.");
+            continue;
+        }
             gestor.agregar(new ToursGastronomicos(
                     c[0], c[1], parsearEntero(c[2]), parsearEntero(c[3]), c[4]
             ));

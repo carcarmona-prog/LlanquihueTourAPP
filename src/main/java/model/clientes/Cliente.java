@@ -34,7 +34,13 @@ public class Cliente extends Personal implements Registrable {
     }
     @Override
     public String mostrarDatos() {
-        return "Cliente -> Nombre: " + nombre + ", Edad: " + edad + ", RUT: " + rut + ",  Dirección: " + direccion + ", NumeroDeCliente: " + NumeroDeCliente;
+        return "Cliente -> Nombre: " + nombre + "\n"
+                + "Edad: " + edad + "\n"
+                + "RUT: " + rut + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Número de cliente: " + NumeroDeCliente;
     }
 
     @Override

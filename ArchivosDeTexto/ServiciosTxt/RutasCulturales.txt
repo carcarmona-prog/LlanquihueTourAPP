@@ -1,5 +1,6 @@
-Ruta patrimonial;Visita a iglesias coloniales;12;350.000;3
-Circuito histórico;Recorrido por museos locales;8;500.000;5
-Tour urbano;Exploración de murales y arte callejero;4;280.000;4
-Camino ancestral;Encuentro con comunidades originarias;10;420.000;6
-Ruta literaria;Recorrido por casas de escritores;8;250.000;3
+tipoDeActividad;nombre;duración;precio;numeroDeParadas
+Ruta patrimonial;Visita a iglesias coloniales;12;350000;3
+Circuito histórico;Recorrido por museos locales;8;500000;5
+Tour urbano;Exploración de murales y arte callejero;4;280000;4
+Camino ancestral;Encuentro con comunidades originarias;10;420000;6
+Ruta literaria;Recorrido por casas de escritores;8;250000;3

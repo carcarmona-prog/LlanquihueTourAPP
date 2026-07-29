@@ -37,7 +37,7 @@ public class Main {
     private static final Gestor<Registrable> gestorClientes = new Gestor<>();
 
     public static void main(String[] args) {
-        cargarTodo();
+        cargarDatos();
 
         int opcion;
         do {
@@ -49,7 +49,7 @@ public class Main {
                 case 3 -> menuContratistas();
                 case 4 -> menuClientes();
                 case 0 -> {
-                    guardarTodo();
+                    guardarDatos();
                     System.out.println("Datos guardados.");
                 }
                 default -> System.out.println("Opción inválida.");
@@ -58,17 +58,17 @@ public class Main {
     }
 
     // =========================================================
-    // Carga / guardado general
+    // Carga / guardado general colecciones que sostienen los datos del programa usando la lista dinámica.
     // =========================================================
 
-    private static void cargarTodo() {
+    private static void cargarDatos() {
         gestorDatos.cargarTodos(gestorServicios);
         gestorDatos.cargarTodoElPersonal(gestorPersonal);
         gestorDatos.cargarTodosLosContratistas(gestorContratistas);
         gestorDatos.cargarClientes(gestorClientes);
     }
 
-    private static void guardarTodo() {
+    private static void guardarDatos() {
         gestorDatos.guardarTodos(gestorServicios.obtenerLista());
         gestorDatos.guardarTodoElPersonal(gestorPersonal.obtenerLista());
         gestorDatos.guardarTodosLosContratistas(gestorContratistas.obtenerLista());
@@ -78,7 +78,11 @@ public class Main {
     private static List<Cliente> filtrarClientes(List<Registrable> lista) {
         List<Cliente> clientes = new ArrayList<>();
         for (Registrable r : lista) {
-            if (r instanceof Cliente c) clientes.add(c);
+            if (r instanceof Cliente c) clientes.add(c); //Esta es la sintaxis moderna de Java (pattern matching for instanceof, desde Java 16): en una sola línea,
+                                                         // Pregunta "¿este Registrable es en realidad un Cliente?", y si la respuesta es sí,
+                                                         // automáticamente lo castea y te lo entrega ya con el tipo correcto en la variable c
+                                                          // — sin necesitar un cast manual como (Cliente) r. Ese c ya es de tipo Cliente,
+                                                          //así que clientes.add(c) es perfectamente válido: estás agregando un Cliente a un List<Cliente>.
         }
         return clientes;
     }
@@ -333,7 +337,15 @@ public class Main {
     /**
      * Pide el RUT en un bucle hasta que sea válido — nunca devuelve null,
      * así los métodos que la llaman no necesitan chequear nada después.
-     */
+     *    /**
+     *      * Elimina de 'gestor' el primer elemento cuyo nombre coincida
+     *      * (sin distinguir mayúsculas/minúsculas). Sirve para los 4 dominios
+     *      * porque coincideNombre() compara contra la clase BASE de cada uno
+     *      * (ExcursionPersonalizada, Personal, ColaboradoresExternos) — las
+     *      * subclases heredan el getter, así que quedan cubiertas sin repetir
+     *      * un "if" por cada una.
+     *      */
+
 
     private static void eliminarPorNombre(Gestor<Registrable> gestor, String etiqueta) {
         String nombre = leerTexto(etiqueta);
@@ -402,8 +414,9 @@ public class Main {
         }
         for (Registrable r : lista) {
             System.out.println(r.mostrarDatos());
+            System.out.println("--------------------------------------------------");
         }
-        System.out.println("--------------------------------------------------");
+
         System.out.println("Total: " + lista.size());
     }
 }

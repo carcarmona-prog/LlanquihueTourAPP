@@ -1,4 +1,4 @@
-Jose Melo;34;16125584-5;las casas;7858;Arauco;bio bio;js@gmail.com;989656525;Chofer Experto
+nombre;edad;dirección;email;telefono;especialidad
 María Torres;28;17896532-2;San Miguel;4521;Concepción;bio bio;mtorres@gmail.com;912345678;Ingeniera Civil
 Luis Fernández;40;14589321-7;Providencia;9632;Temuco;araucanía;luisf@gmail.com;987654321;Profesor Matemáticas
 Carolina Soto;35;16325987-3;Ñuñoa;7854;Los Ángeles;bio bio;csoto@hotmail.com;956789123;Enfermera Jefe

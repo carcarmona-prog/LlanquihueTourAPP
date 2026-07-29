@@ -1,6 +1,5 @@
-Pesca;pesca deportiva;6;180.000;lancha a motor
-Kayak;recorrido por río tranquilo;8;120.000;guía especializado
-Cabalgata;cabalgata en praderas;5;95.000;caballos entrenados
-Camping;campamento en bosque nativo;12;250.000;carpas y fogata
-Rafting;descenso por rápidos;10;300.000;equipo de seguridad
-Trekking;ascenso al cerro nevado;15;200.000;guía de montaña
+tipoDeActividad;nombre;duración;precio;tipo De Navegación
+Cabalgata;cabalgata en praderas;5;95000;caballos entrenados
+Camping;campamento en bosque nativo;12;250000;carpas y fogata
+Rafting;descenso por rápidos;10;300000;equipo de seguridad
+Trekking;ascenso al cerro nevado;15;200000;guía de montaña

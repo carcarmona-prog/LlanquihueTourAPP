@@ -29,7 +29,11 @@ public class RutasCulturales extends ExcursionPersonalizada implements Registrab
     }
     @Override
     public String mostrarDatos() {
-        return "Rutas Culturales -> Tipo de actividad: " + tipoDeActividad + ", Nombre de la actividad: " + nombre + ",  Duración: " + duracion + ", precio: " + precio + ", Numero de paradas: " + numeroDeParadas ;
+        return "Rutas Culturales -> Tipo de actividad: " + tipoDeActividad + "\n"
+                + "Nombre de la actividad: " + nombre + "\n"
+                + "Duración: " + duracion + "\n"
+                + "Precio: " + precio + "\n"
+                + "Número de paradas: " + numeroDeParadas;
     }
     @Override
     public String toString() {

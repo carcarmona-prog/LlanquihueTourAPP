@@ -33,6 +33,12 @@ public class Guias extends Personal implements Registrable {
 
     @Override
     public String mostrarDatos() {
-        return "Guia Turístico -> Nombre: " + nombre +  ", Edad: " + edad + ", RUT: " + rut + ",  Dirección: " + direccion + ", Email: " + email + ", Telefono: " + telefono + ", Idiomas: " + idiomas;
+        return "Guia Turístico -> Nombre: " + nombre + "\n"
+                + "Edad: " + edad + "\n"
+                + "RUT: " + rut + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Idiomas: " + idiomas;
     }
 }

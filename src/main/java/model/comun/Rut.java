@@ -34,7 +34,7 @@ public class Rut  {
 
 
     public String mostrarDatos()throws RutInvalidoException {
-        return "RUT: " + numero;
+        return numero;
     }
 
     @Override

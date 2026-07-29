@@ -83,7 +83,12 @@ public class Personal implements Registrable, Mostrable {
 
     @Override
     public String mostrarDatos() {
-        return "Personal -> Nombre: " + nombre + ", Edad: " + edad + ", RUT: " + rut + ",  Dirección: " + direccion + ", Email: " + email + ", Telefono: " + telefono;
+        return "Personal -> Nombre: " + nombre + "\n"
+                + "Edad: " + edad + "\n"
+                + "RUT: " + rut + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono;
     }
     @Override
     public String toString() {

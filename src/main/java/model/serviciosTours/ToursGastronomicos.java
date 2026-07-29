@@ -31,7 +31,11 @@ public class ToursGastronomicos extends ExcursionPersonalizada implements Regist
 
     @Override
     public String mostrarDatos() {
-        return "Tours Gastronómicos -> Tipo De Actividad: " + tipoDeActividad + ", Nombre: " + nombre + ", Duración: " + duracion + ", Precio: " + precio + ", Tipo de Transporte: " + tipoDeTransporte;
+        return "Tours Gastronómicos -> Tipo De Actividad: " + tipoDeActividad + "\n"
+                + "Nombre: " + nombre + "\n"
+                + "Duración: " + duracion + "\n"
+                + "Precio: " + precio + "\n"
+                + "Tipo de Transporte: " + tipoDeTransporte;
     }
 
     @Override

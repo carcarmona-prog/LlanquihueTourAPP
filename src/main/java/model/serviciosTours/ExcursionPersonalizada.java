@@ -60,7 +60,10 @@ public class ExcursionPersonalizada implements Registrable {
 
     @Override
     public String mostrarDatos() {
-        return "Excursion personalizada -> Tipo de actividad: " + tipoDeActividad + ", Nombre de la actividad: " + nombre + ", Duración estimada: " + duracion + ", Precio: " + precio;
+        return "Excursion personalizada -> Tipo de actividad: " + tipoDeActividad + "\n"
+                + "Nombre de la actividad: " + nombre + "\n"
+                + "Duración estimada: " + duracion + "\n"
+                + "Precio: " + precio + "$";
     }
     @Override
     public String toString() {

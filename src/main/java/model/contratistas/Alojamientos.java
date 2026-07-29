@@ -32,7 +32,13 @@ public class Alojamientos extends ColaboradoresExternos implements Registrable {
     }
     @Override
     public String mostrarDatos() {
-        return "Nombre del Alojamiento: " + nombreEmpresa + ", Representante: " + representante + ", RUT: " + rut + ", Email:  " + email + ", Teléfono: " + telefono + ", Dirección: " + direccion + ", Precio por noche: " + precioPorNoche + " ($).";
+        return "Nombre del Alojamiento: " + nombreEmpresa + "\n"
+                + "Representante: " + representante + "\n"
+                + "RUT: " + rut + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Precio por noche: " + precioPorNoche + " ($)";
     }
     @Override
     public String toString(){

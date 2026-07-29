@@ -33,6 +33,12 @@ public class Proveedores extends ColaboradoresExternos implements Registrable {
 
     @Override
     public String mostrarDatos() {
-        return "Nombre del proveedor: " + nombreEmpresa +  ", Representante: " + representante + ", RUT: " + rut + ", Email: " + email + ", Teléfono: " + telefono + ", Dirección: " + direccion + ", Servicio: " + servicio;
+        return "Nombre del proveedor: " + nombreEmpresa + "\n"
+                + "Representante: " + representante + "\n"
+                + "RUT: " + rut + "\n"
+                + "Email: " + email + "\n"
+                + "Teléfono: " + telefono + "\n"
+                + "Dirección: " + direccion + "\n"
+                + "Servicio: " + servicio;
     }
 }

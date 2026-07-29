@@ -31,7 +31,10 @@ public class PaseosLacustres extends ExcursionPersonalizada implements Registrab
 
     @Override
     public String mostrarDatos() {
-        return "Paseo de lacustres -> Nombre del paseo: " + nombre + ", Duración: " + duracion + ", Precio: " + precio + ", Tipo de navegación: " + tipoDeNavegacion;
+        return "Paseo de lacustres -> Nombre del paseo: " + nombre + "\n"
+                + "Duración: " + duracion + "\n"
+                + "Precio: " + precio + "\n"
+                + "Tipo de navegación: " + tipoDeNavegacion;
     }
 
     @Override
