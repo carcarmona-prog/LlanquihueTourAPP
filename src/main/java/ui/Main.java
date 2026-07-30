@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.Scanner;
 
 /**
- * Clase principal donde creamos la logiica I/O del programa.
+ * Clase principal donde creamos la lógica I/O del programa.
  */
 
 public class Main {
