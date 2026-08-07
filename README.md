@@ -44,13 +44,16 @@ Estructura del programa:
           ├──ToursGastronomicos.txt
 
 📁 src/
-├── ui/                      # Clase principal con el método main
-│   └── Main.java
+├── ui/                      # Clases con métodos main
+│ │── Main.java
+│ │── MainSwing.java
+│ └── VentanaPrincipal.java
+
 
 ├── model/                   # Clases de dominio
 │   ├── clientes/
 │   │   └── Cliente.java
-│   ├── comun/
+│   ├── común/
 │   │   ├── Direccion.java
 │   │   └── Rut.java
 │   ├── contratistas/
@@ -65,7 +68,7 @@ Estructura del programa:
 │       ├── ExcursionPersonalizada/
 │       ├── PaseosLacustres/
 │       ├── RutasCulturales/
-│       └── ToursGastronomicos/
+│       └── ToursGastronómicos/
 
 ├── data/                    # Clases de datos
 │   ├── Gestor.java
@@ -80,22 +83,6 @@ Estructura del programa:
 ├── util/                    # Utilidades
 │   └── RutInvalidoException.java
 
-├── resources/               # Archivos de texto
-│   ├── ClientesTxt/
-│   │   └── datosClientes.txt
-│   ├── ContratistasTxt/
-│   │   ├── Alojamientos.txt
-│   │   ├── ColaboladoresExternos.txt
-│   │   └── Proveedores.txt
-│   ├── PersonalTxt/
-│   │   ├── Guias.txt
-│   │   ├── Operadores.txt
-│   │   └── personal.txt
-│   └── ServiciosTxt/
-│       ├── ExcursionesPersonalizadas.txt
-│       ├── PaseosLacustres.txt
-│       ├── RutasCulturales.txt
-│       └── ToursGastronomicos.txt
 
 
 ⚙️ Instrucciones para clonar y ejecutar el proyecto Clona el repositorio desde GitHub: git clone: https://github.com/carcarmona-prog/LlanquihueTourAPP.git Abre el proyecto en IntelliJ IDEA.

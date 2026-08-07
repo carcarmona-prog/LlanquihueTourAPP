@@ -23,7 +23,7 @@ import java.util.List;
 
 /**
  * Gestor encargado de la lógica de lectura y persistencia del programa.
- * Metodos guardar y cargar para cada tipo de servicio o elemento.
+ * Métodos guardar y cargar para cada tipo de servicio o elemento.
  * Lista dinámica Registrable con el fin de unificar la gestion del programa.
  */
 
@@ -44,18 +44,17 @@ public class GestorDatos {
     private static final String RUTA_RUTAS_CULTURALES = "ArchivosDeTexto/ServiciosTxt/RutasCulturales.txt";
     private static final String RUTA_TOURS_GASTRONOMICOS = "ArchivosDeTexto/ServiciosTxt/ToursGastronomicos.txt";
 
-
     private static final String ENCABEZADO_EXCURSION_PERSONALIZADA = "tipoDeActividad;nombre;duración;precio";
     private static final String ENCABEZADO_PASEOS_LACUSTRES = "tipoDeActividad;nombre;duración;precio;tipo De Navegación";
     private static final String ENCABEZADO_RUTAS_CULTURALES = "tipoDeActividad;nombre;duración;precio;numeroDeParadas";
     private static final String ENCABEZADO_TOURS_GASTRONOMICOS = "tipoDeActividad;nombre;duración;precio;tipoDeTransporte";
     private static final String ENCABEZADO_CLIENTES = "nombre;edad;rut;dirección;email;teléfono;numero de cliente";
-    private static final String ENCABEZADO_ALOJAMIENTOS = "nombre empresa;representante;rut;email;telefono;direccion;precio por noche";
-    private static final String ENCABEZADO_COLABORADORES_EXTERNOS = "nombreEmpresa;representante;Rut;email;telefono;Direccion";
-    private static final String ENCABEZADO_GUIAS = "nombre;edad;rut;direccion;email;telefono;idiomas";
-    private static final String ENCABEZADO_PERSONAL = "nombre;edad;dirección;email;telefono";
-    private static final String ENCABEZADO_OPERADORES = "nombre;edad;dirección;email;telefono;especialidad";
-    private static final String ENCABEZADO_PROVEEDORES = "nombre;edad;dirección;email;telefono;servicio";
+    private static final String ENCABEZADO_ALOJAMIENTOS = "nombre empresa;representante;rut;email;teléfono;dirección;precio por noche";
+    private static final String ENCABEZADO_COLABORADORES_EXTERNOS = "nombreEmpresa;representante;Rut;email;teléfono;Dirección";
+    private static final String ENCABEZADO_GUIAS = "nombre;edad;rut;dirección;email;teléfono;idiomas";
+    private static final String ENCABEZADO_PERSONAL = "nombre;edad;dirección;email;teléfono";
+    private static final String ENCABEZADO_OPERADORES = "nombre;edad;dirección;email;teléfono;especialidad";
+    private static final String ENCABEZADO_PROVEEDORES = "nombre;edad;dirección;email;teléfono;servicio";
 
 
 
@@ -98,6 +97,11 @@ public class GestorDatos {
     // Personal
     // =========================================================
 
+    /**Métodos Individuales de Guardado (guardar...)Para cada tipo de entidad (como Personal, Guías, Clientes, etc.),
+     existe un metodo de guardado dedicado. El flujo de estos métodos es idéntico:Crean una lista de textos (List<String>) y le añaden el encabezado correspondiente en la primera línea.
+     Recorren la lista de objetos y utilizan String.join(";", ...) para concatenar todos los atributos del objeto separados por punto y coma.
+     Desglosan objetos complejos internamente, como obtener el número de la clase Rut o la calle, número, comuna y región de la clase Direccion.  Envían esta lista de textos al metodo auxiliar encargado de escribir el archivo.
+     */
     public void guardarPersonal(List<Personal> personas) {
         List<String> lineas = new ArrayList<>();
         lineas.add(ENCABEZADO_PERSONAL);
@@ -114,8 +118,8 @@ public class GestorDatos {
 
     public void cargarPersonal(Gestor<Registrable> gestor) {
         List<String> lineas = leerLineas(RUTA_PERSONAL);
-        for (int i = 1; i < lineas.size(); i++) {
-            String[] c = lineas.get(i).split(";");
+        for (int i = 1; i < lineas.size(); i++) {  //utilizo el ciclo for para saltar la primera línea del encabezado.
+            String[] c = lineas.get(i).split(";"); //Dividen cada línea usando split(";") y verifican que la longitud del arreglo coincida con los datos esperados.
             if (c.length < 9){
                 System.out.println("fila " + i + " de Personal.txt tienes menos datos ingresados de los esperados (" + c.length + " de 9), se omite.");
             continue;
